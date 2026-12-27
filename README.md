@@ -11,11 +11,7 @@ In a second terminal, run `node test.mjs` with Chrome installed.
 
 ## Publishing
 
-Keep the draft private until publication is approved. After approval,
-select GitHub Actions as the Pages source and merge the reviewed branch
-into main. The workflow deploys only the exported directory. Further
-pushes to main redeploy automatically. The draft uses noindex in
-app/layout.tsx. Review indexing preferences before launch.
+GitHub Actions deploys the static export on pushes to main.
+Review changes before merging. The source and the website are public.
 
-Project content lives in app/projects.json and contact details in
-app/profile.ts. Only include public material in source files and public/.
+Project content lives in app/projects.json and contact details in app/profile.ts.
