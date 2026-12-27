@@ -1,0 +1,195 @@
+[
+  {
+    "title": "Network intrusion detection",
+    "category": "Machine learning",
+    "description": "I compared random forest and XGBoost models on NSL-KDD traffic to see which kinds of network attacks each model could identify.",
+    "name": "Network Intrusion Detection",
+    "overview": "Machine learning-based identification of malicious network traffic using the NSL-KDD dataset.",
+    "details": [
+      "Technologies: Python, Scapy, Random Forest, XGBoost.",
+      "Future direction: Adaptive intrusion detection and real-time network monitoring."
+    ],
+    "url": "https://github.com/sajad-naderzadeh/Network-Intrusion-Detection-System-ml"
+  },
+  {
+    "title": "Jailbreak evaluation",
+    "category": "LLM safety",
+    "description": "I evaluate how well a detector can distinguish ordinary requests from prompts that try to bypass a language model’s safeguards.",
+    "name": "Jailbreak Detection & Evaluation",
+    "overview": "Systematic evaluation of large language model security against jailbreak and prompt injection attacks.",
+    "details": [
+      "Technologies: Python, Transformers, Hugging Face, Pandas.",
+      "Future direction: Reproducible LLM security benchmarking."
+    ],
+    "url": "https://github.com/sajad-naderzadeh/jailbreak-detection-evaluation"
+  },
+  {
+    "title": "Log anomaly detection",
+    "category": "Cybersecurity",
+    "description": "I used Isolation Forest to flag unusual login patterns and bursts of errors in system logs, then built a dashboard for reviewing alerts.",
+    "name": "Log Anomaly Detection",
+    "overview": "Unsupervised machine learning for identifying suspicious activity in system and security logs.",
+    "details": [
+      "Technologies: Python, Isolation Forest, FastAPI, Streamlit.",
+      "Future direction: Real-time intelligent security monitoring and SOC integration."
+    ],
+    "url": "https://github.com/sajad-naderzadeh/Log-Anomaly-Detection"
+  },
+  {
+    "title": "Aircraft docking · VGDS",
+    "category": "Computer vision",
+    "description": "In this prototype, I use OpenCV and YOLO to locate aircraft in video and estimate their alignment with a parking stand. Testing under changing weather and lighting is still ahead.",
+    "name": "VGDS: Visual Guidance Docking System",
+    "overview": "A computer vision prototype investigating aircraft detection, position estimation, alignment monitoring and visual docking guidance.",
+    "details": [
+      "Technologies: Python, OpenCV, PyTorch, YOLO, DeepSORT.",
+      "Status: Expanded Prototype — 60% estimated development progress.",
+      "Further research and real-world validation required."
+    ],
+    "url": null
+  },
+  {
+    "title": "Jira Bot",
+    "category": "AI engineering",
+    "description": "I built a conversational interface for creating, updating and searching Jira issues through the Jira REST API.",
+    "name": "Jira Bot",
+    "overview": "An AI-powered assistant for natural language issue management and workflow automation.",
+    "details": [
+      "Technologies: Python, FastAPI, Atlassian API, LangChain."
+    ],
+    "url": null
+  },
+  {
+    "title": "Prompt injection detection",
+    "category": "AI security",
+    "description": "I combined text patterns and model scores to flag prompts that try to override an application’s instructions.",
+    "name": "Prompt Injection Detection",
+    "overview": "A security-focused NLP project investigating the detection and classification of prompt injection and jailbreak attacks.",
+    "details": [
+      "Technologies: Python, Transformers, Hugging Face, Pandas, FastAPI."
+    ],
+    "url": "https://github.com/sajad-naderzadeh/prompt-injection-detection"
+  },
+  {
+    "title": "Adversarial ML robustness",
+    "category": "AI security",
+    "description": "I compared how image classifiers respond to small input changes before and after adversarial training.",
+    "name": "Adversarial ML Robustness",
+    "overview": "Investigating deep learning model vulnerabilities, adversarial examples and defence techniques.",
+    "details": [
+      "Technologies: Python, PyTorch, Torchvision, NumPy, Matplotlib."
+    ],
+    "url": "https://github.com/sajad-naderzadeh/Adversarial-ML-Robustness"
+  },
+  {
+    "title": "Phishing URL detection",
+    "category": "Cybersecurity",
+    "description": "I extracted features from web addresses and domain names to classify suspicious links with XGBoost and a support vector machine.",
+    "name": "Phishing URL Detection",
+    "overview": "Classification of phishing and legitimate URLs using URL, domain and content-based features.",
+    "details": [
+      "Technologies: Python, Pandas, Scikit-learn, XGBoost, FastAPI.",
+      "Future direction: Real-time phishing protection."
+    ],
+    "url": "https://github.com/sajad-naderzadeh/Phishing-URL-Detection-Project-ML-include"
+  },
+  {
+    "title": "Malware classification",
+    "category": "Cybersecurity",
+    "description": "I compared classifiers on static file features from the ClaMP dataset to distinguish malicious software from benign files.",
+    "name": "Malware Detection Using ML",
+    "overview": "Machine learning classification of malicious and benign software using static malware features from the ClaMP dataset.",
+    "details": [
+      "Technologies: Python, Scikit-learn, XGBoost, LightGBM, SHAP.",
+      "Future direction: Behavioural malware analysis and detection of emerging malware families."
+    ],
+    "url": "https://github.com/sajad-naderzadeh/Malware-Detection-using-Machine-Learning"
+  },
+  {
+    "title": "Credit card fraud detection",
+    "category": "Financial ML",
+    "description": "I used SMOTE and ensemble models to identify fraudulent transactions in an imbalanced dataset.",
+    "name": "Credit Card Fraud Detection",
+    "overview": "Machine learning-based identification of fraudulent financial transactions using imbalanced data handling and ensemble models.",
+    "details": [
+      "Technologies: Python, Scikit-learn, XGBoost, SMOTE, FastAPI.",
+      "Future direction: Real-time fraud monitoring and explainable predictions."
+    ],
+    "url": "https://github.com/sajad-naderzadeh/Credit-Card-Fraud-Detection-Ml"
+  },
+  {
+    "title": "Persian sentiment analysis",
+    "category": "Language models",
+    "description": "I normalised Persian text and trained classifiers to recognise positive, negative and neutral sentiment.",
+    "name": "Persian Sentiment Analysis",
+    "overview": "Natural language processing for sentiment classification and analysis of Persian-language text.",
+    "details": [
+      "Technologies: Python, Hazm, Pandas, Scikit-learn.",
+      "Status: Completed."
+    ],
+    "url": "https://github.com/sajad-naderzadeh/-persian-sentiment-analysis"
+  },
+  {
+    "title": "AI for accountability",
+    "category": "Responsible AI",
+    "description": "I explored how feature explanations and bias checks can help people review a model’s decisions.",
+    "name": "Artificial Intelligence for Accountability",
+    "overview": "Exploring explainable AI, transparency, decision traceability and responsible decision-making.",
+    "details": [
+      "Technologies: Python, SHAP, Scikit-learn, FastAPI.",
+      "Status: Completed — further development planned."
+    ],
+    "url": "https://github.com/sajad-naderzadeh/Artificial_intelligence_for_accountability_and_banking_complaints_final"
+  },
+  {
+    "title": "Blood supply chain",
+    "category": "Optimisation",
+    "description": "I modelled blood inventory and hospital demand as an optimisation problem, accounting for blood group compatibility and transport costs.",
+    "name": "Blood Supply Chain Optimisation",
+    "overview": "An AI-assisted optimisation system integrating mathematical programming, genetic algorithms and conversational decision support.",
+    "details": [
+      "Technologies: Python, PuLP, DEAP, Google Gemini, FastAPI.",
+      "Status: Completed."
+    ],
+    "url": "https://github.com/sajad-naderzadeh/blood_supply_chain"
+  },
+  {
+    "title": "MedGuard AI · In progress",
+    "category": "Health AI",
+    "description": "I’m building a research prototype with FastAPI and MongoDB to explore cardiovascular risk prediction and explain how individual features influence a score.",
+    "name": "MedGuard AI",
+    "overview": "A healthcare research prototype focused on cardiovascular risk prediction, explainability and clinical decision support.",
+    "details": [
+      "Technologies: Python, FastAPI, MongoDB, Scikit-learn, SHAP, JWT.",
+      "Status: In Progress — 70% estimated development progress.",
+      "Research use only. Not intended for clinical diagnosis."
+    ],
+    "url": null
+  },
+  {
+    "title": "Breast cancer research · In progress",
+    "category": "Medical imaging",
+    "description": "I’m preparing and annotating breast images for experiments with lesion detection and segmentation.",
+    "name": "Breast Cancer AI Research",
+    "overview": "A medical computer vision research initiative currently focused on dataset preparation, annotation and image analysis.",
+    "details": [
+      "Technologies: Python, PyTorch, OpenCV, MONAI, Label Studio.",
+      "Status: In Development — 60% estimated development progress.",
+      "Research use only."
+    ],
+    "url": null
+  },
+  {
+    "title": "GODAI · Early research",
+    "category": "Distributed systems",
+    "description": "I’m studying how service dependencies, logs and metrics could help engineers trace failures across microservices.",
+    "name": "GODAI: AI-Driven Microservices Governance",
+    "overview": "An early-stage research initiative exploring intelligent supervision, observability and operational analysis of distributed microservices.",
+    "details": [
+      "Planned technologies: Python, Docker, Kubernetes, Prometheus, Grafana, OpenTelemetry and AI agents.",
+      "Status: Early-Stage Research — 10% estimated development progress.",
+      "AI-assisted supervision is planned for a later phase."
+    ],
+    "url": null
+  }
+]
