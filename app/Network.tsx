@@ -15,25 +15,25 @@ export default function Network() {
   function paint(now:number) {
    frame=0
    const age=now-last
-   const opacity=reduced.matches?0:Math.max(0,1-Math.max(0,age-220)/850)
+   const opacity=reduced.matches?0:Math.max(0,1-Math.max(0,age-320)/1050)
    strength+=(opacity-strength)*.2
    if (strength<.002 && !opacity) strength=0
    const c=ctx!
    c.clearRect(0,0,innerWidth,innerHeight)
    c.fillStyle=c.strokeStyle='#afc5ff'
-   c.lineWidth=.7
+   c.lineWidth=1
    const nearby=[]
    for (const p of points) {
-    const intensity=strength*Math.max(0,1-Math.hypot(p.x-x,p.y-y)/195)
-    c.globalAlpha=.135+intensity*.34
+    const intensity=strength*Math.max(0,1-Math.hypot(p.x-x,p.y-y)/240)
+    c.globalAlpha=.25+intensity*.42
     c.beginPath()
-    c.arc(p.x,p.y,.88+intensity*.45,0,Math.PI*2)
+    c.arc(p.x,p.y,1.1+intensity*.55,0,Math.PI*2)
     c.fill()
     if (!intensity) continue
     for (const q of nearby) {
      const distance=Math.hypot(p.x-q.x,p.y-q.y)
-     if (distance>124) continue
-     c.globalAlpha=.31*Math.min(intensity,q.intensity)*(1-distance/140)
+     if (distance>135) continue
+     c.globalAlpha=.54*Math.min(intensity,q.intensity)*(1-distance/160)
      c.beginPath()
      c.moveTo(p.x,p.y)
      c.lineTo(q.x,q.y)

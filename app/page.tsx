@@ -32,8 +32,8 @@ function Projects(){
 function Contact(){
  const [copied,set]=useState('')
  return <section id="contact"><h2>Get in touch</h2><div className="contacts grid md:grid-cols-2 gap-x-12">
- {contacts.map(([label,value,href],i)=><div key={label}><small>{label}</small><a href={href}>{value} ↗</a>
- {i<3&&<button aria-label={copied===label?'Copied':'Copy '+label} onClick={async()=>{try{await navigator.clipboard.writeText(value);set(label);setTimeout(()=>set(''),1800)}catch{window.prompt('Copy',value)}}}>{copied===label?<Check size={16}/>:<Copy size={16}/>}</button>}</div>)}
+ {contacts.map(([label,value,href])=><div key={label}><small>{label}</small><a href={href}>{value} ↗</a>
+ {href.startsWith('mailto:')&&<button aria-label={copied===label?'Copied':'Copy '+label} onClick={async()=>{try{await navigator.clipboard.writeText(value);set(label);setTimeout(()=>set(''),1800)}catch{window.prompt('Copy',value)}}}>{copied===label?<Check size={16}/>:<Copy size={16}/>}</button>}</div>)}
  </div></section>
 }
 export default function Page(){
@@ -63,7 +63,7 @@ export default function Page(){
  <Art id={0}/></div>
  <Projects/>
  <section id="about" className="grid"><h2>About me</h2><div>
- <p>I’m Sajad Naderzadeh Mehrabani, an AI engineer based in Belfast. At Queen’s University Belfast, I’m studying how machine learning systems perform outside the conditions they were trained on.</p>
+ <p>I’m Sajad Naderzadeh Mehrabani, an AI engineer. At Queen’s University Belfast, I’m studying how machine learning systems perform outside the conditions they were trained on.</p>
  <p>I studied computer engineering at Sharif University of Technology, where I also taught programming as a teaching assistant. My engineering work spans Python APIs, language models and retrieval systems.</p>
  {jobs.map(([name,date,text])=><details key={name}><summary><span>{name}<em>{date}</em></span></summary><div className="job">{text}</div></details>)}
  </div></section><Contact/></main>
