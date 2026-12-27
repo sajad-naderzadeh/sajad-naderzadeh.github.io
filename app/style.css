@@ -101,3 +101,13 @@ summary{grid-template-columns:1fr auto;gap:4px}summary small{grid-column:1/-1;fo
 @keyframes detect{0%,100%{opacity:0}18%,72%{opacity:.85}}
 @keyframes sweep{from{top:0}to{top:86%}}
 .field span{color:#c0cced}
+.back-top{display:none}
+@media(max-width:767px){
+ .back-top{
+  position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom));
+  z-index:4;display:grid;place-items:center;width:44px;height:44px;
+  color:var(--jade);background:#101817f5;border:1px solid #29cf9866;
+  border-radius:50%;box-shadow:0 4px 18px #0005
+ }
+ #contact{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+}

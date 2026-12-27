@@ -1,7 +1,7 @@
 'use client'
 import Identity from './Identity'
 import Art from './Art'
-import {Github,Linkedin,ArrowUpRight,ArrowDown,Copy,Check,X} from 'lucide-react'
+import {Github,Linkedin,ArrowUpRight,ArrowDown,ArrowUp,Copy,Check,X} from 'lucide-react'
 import {useEffect,useRef,useState} from 'react'
 import {motion,useReducedMotion} from 'framer-motion'
 import projects from './projects.json'
@@ -36,6 +36,16 @@ function Contact(){
  {href.startsWith('mailto:')&&<button aria-label={copied===label?'Copied':'Copy '+label} onClick={async()=>{try{await navigator.clipboard.writeText(value);set(label);setTimeout(()=>set(''),1800)}catch{window.prompt('Copy',value)}}}>{copied===label?<Check size={16}/>:<Copy size={16}/>}</button>}</div>)}
  </div></section>
 }
+function BackToTop(){
+ const [visible,setVisible]=useState(false)
+ useEffect(()=>{
+  const update=()=>setVisible(window.scrollY>350)
+  update()
+  window.addEventListener('scroll',update,{passive:true})
+  return ()=>window.removeEventListener('scroll',update)
+ },[])
+ return visible ? <a className="back-top" href="#home" aria-label="Back to top"><ArrowUp size={21}/></a> : null
+}
 export default function Page(){
  const main=useRef<HTMLElement>(null)
  useEffect(()=>{
@@ -66,5 +76,5 @@ export default function Page(){
  <p>I’m Sajad Naderzadeh Mehrabani, an AI engineer. At Queen’s University Belfast, I’m studying how machine learning systems perform outside the conditions they were trained on.</p>
  <p>I studied computer engineering at Sharif University of Technology, where I also taught programming as a teaching assistant. My engineering work spans Python APIs, language models and retrieval systems.</p>
  {jobs.map(([name,date,text])=><details key={name}><summary><span>{name}<em>{date}</em></span></summary><div className="job">{text}</div></details>)}
- </div></section><Contact/></main>
+ </div></section><Contact/><BackToTop/></main>
 }

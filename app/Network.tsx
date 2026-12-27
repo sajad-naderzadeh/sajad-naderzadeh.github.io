@@ -9,13 +9,26 @@ export default function Network() {
   const ctx = canvas.getContext('2d')
   if (!ctx) return
   const reduced = matchMedia('(prefers-reduced-motion: reduce)')
-  const points: {x:number,y:number}[] = []
+  const mobile=matchMedia('(hover: none) and (pointer: coarse)')
+ let previous=0
+ const points: {x:number,y:number}[] = []
   let frame=0, x=0, y=0, strength=0, last=0
 
   function paint(now:number) {
    frame=0
+   const drift=mobile.matches && !reduced.matches
+   if(drift && previous && now-previous<48){
+    frame=requestAnimationFrame(paint)
+    return
+   }
+   previous=now
+   if(drift){
+    x=innerWidth*(.5+.31*Math.sin(now/5800))
+    y=innerHeight*(.5+.29*Math.sin(now/7700+.7))
+   }
    const age=now-last
-   const opacity=reduced.matches?0:Math.max(0,1-Math.max(0,age-320)/1050)
+   const opacity=reduced.matches?0:drift?.55+.08*Math.sin(now/2700):Math.max(0,1-Math.max(0,age-320)/1050)
+   if(reduced.matches) strength=0
    strength+=(opacity-strength)*.2
    if (strength<.002 && !opacity) strength=0
    const c=ctx!
@@ -41,7 +54,7 @@ export default function Network() {
     }
     nearby.push({...p,intensity})
    }
-   if (strength) frame=requestAnimationFrame(paint)
+   if (strength || drift) frame=requestAnimationFrame(paint)
   }
   function resize() {
    const ratio=Math.min(devicePixelRatio,2)
@@ -64,10 +77,14 @@ export default function Network() {
   }
   last=-2000
   resize()
+  mobile.addEventListener('change',resize)
+  reduced.addEventListener('change',resize)
   window.addEventListener('resize',resize)
   window.addEventListener('pointermove',move,{passive:true})
   return ()=>{
    cancelAnimationFrame(frame)
+   mobile.removeEventListener('change',resize)
+   reduced.removeEventListener('change',resize)
    window.removeEventListener('resize',resize)
    window.removeEventListener('pointermove',move)
   }
