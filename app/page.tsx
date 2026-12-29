@@ -62,7 +62,7 @@ export default function Page(){
   return ()=>observer.disconnect()
  },[])
  return <main id="home" ref={main}>
- <header className="flex justify-between items-center"><a className="logo" href="#home">SN</a>
+ <header className="flex justify-between items-center"><a className="logo" href="#home" aria-label="Sajad Naderzadeh – Home" />
  <nav className="flex"><a href="#projects">Projects</a><a href="#about">About</a><a href={github}>GitHub ↗</a></nav>
  <a className="pill" href="#contact">Get in touch ↗</a></header>
  <div className="hero grid items-center"><div><Identity/>

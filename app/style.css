@@ -4,8 +4,10 @@ body{background:#0b0a0d;color:#f6f5f2;font:13px/1.6 "Helvetica Neue",Arial,sans-
 main{width:87%;max-width:1280px;margin:auto;padding-bottom:12px}
 header,section,.hero{border-bottom:var(--line)}
 header{height:72px;font-size:13px}
-.logo{font-size:21px;font-weight:700;letter-spacing:-1.4px}
-.logo:after,h1:after,h2:after{content:".";color:var(--jade)}
+.logo{display:block;width:46px;height:46px;border-radius:50%;background:white;overflow:hidden;flex:none}
+.logo::before{content:"";display:block;height:96%;background:url(/sj.webp) 20% 36% / 111% auto no-repeat}
+@media(max-width:767px){.logo{width:38px;height:38px}}
+h1:after,h2:after{content:".";color:var(--jade)}
 nav{gap:30px}
 a,button,summary{cursor:pointer;transition:color .22s,background .22s}
 a:hover,summary:hover,button:hover span,.info a,.contacts a,.hero small{color:var(--jade)}
